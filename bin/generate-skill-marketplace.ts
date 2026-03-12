@@ -39,6 +39,7 @@ const items = fs
     console.log(`Added: ${data.name}`);
     return {
       id: dir.name,
+      name: data.name || dir.name,
       description: foldedScalar(data.description),
       category: data.metadata?.category || undefined,
       githubUrl: `${GITHUB_BASE_URL}/${dir.name}`,
