@@ -1,0 +1,64 @@
+[
+	{
+		"id": "pfmnnwakupwwdej",
+		"schemaVersion": 1,
+		"category": "workflow",
+		"title": "Recent agent workflow",
+		"content": "Successful sequence: update_todo_list -> read_file -> search_files -> apply_patch -> execute_command -> attempt_completion. Strategy=quick; writes=2; commands=3.",
+		"tags": [
+			"crie",
+			"novo",
+			"mode",
+			"users",
+			"wesley",
+			"marinho",
+			"documents",
+			"projetos",
+			"gerais",
+			"codeseek-marketplace",
+			"agent",
+			"workflow"
+		],
+		"modeHints": [
+			"agent"
+		],
+		"importance": 0.7,
+		"pinned": false,
+		"source": "completion",
+		"createdAt": "2026-04-07T00:42:47.184Z",
+		"updatedAt": "2026-04-07T00:42:47.184Z",
+		"useCount": 0,
+		"dedupeKey": "recent-workflow:agent"
+	},
+	{
+		"id": "pfmnnwakw6a42n5",
+		"schemaVersion": 1,
+		"category": "preference",
+		"title": "Agent execution preferences",
+		"content": "Recent successful tasks benefited from todo tracking for multi-step execution.",
+		"tags": [
+			"crie",
+			"novo",
+			"mode",
+			"users",
+			"wesley",
+			"marinho",
+			"documents",
+			"projetos",
+			"gerais",
+			"codeseek-marketplace",
+			"todo"
+		],
+		"modeHints": [
+			"agent",
+			"plan"
+		],
+		"importance": 0.65,
+		"pinned": false,
+		"source": "completion",
+		"createdAt": "2026-04-07T00:42:47.238Z",
+		"updatedAt": "2026-04-07T00:42:47.238Z",
+		"useCount": 0,
+		"dedupeKey": "agent-execution-preferences"
+	}
+]
